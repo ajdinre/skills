@@ -8,7 +8,7 @@ description: "Read-only map of an unfamiliar repo: components, entry points, dat
 ## Rules
 
 - Strictly read-only. Never edit, create or delete files in the repo, never install anything, never commit.
-- Never execute code, builds or tests. Read files and git history only. To actually run the tests, point the user to the local-tests skill.
+- Never execute code, builds or tests. Read files and git history only. To actually run the tests, point the user to the tests skill.
 - Never connect to databases, brokers or external services.
 - State facts only where the code or docs show them. Anything inferred is marked "inferred". Anything unclear goes under Open questions.
 - Plain-text output with numbered sections.

@@ -1,9 +1,9 @@
 ---
-name: codebase-maintenance
+name: housekeeping
 description: "Read-only codebase audit: security, input handling, dependencies, concurrency, database, architecture, dead code, comments, lint, formatting. Numbered report, then asks what to fix."
 ---
 
-# Codebase maintenance
+# Housekeeping
 
 Audit a repository and report what needs attention. The audit changes nothing. Fixes happen only after the user selects findings at the end.
 

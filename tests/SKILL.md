@@ -1,9 +1,9 @@
 ---
-name: local-tests
+name: tests
 description: "Find how to test a repo, list existing and useful missing test types, run selected tests locally after confirmation, leave the repo clean. Never runs CI remotely."
 ---
 
-# Local tests
+# Tests
 
 ## Rules
 
