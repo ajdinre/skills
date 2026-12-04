@@ -1,9 +1,9 @@
 ---
-name: repo-onboarding
+name: what
 description: "Read-only map of an unfamiliar repo: components, entry points, data flow, dependencies, config, local setup, conventions, hotspots. Numbered plain-text report."
 ---
 
-# Repo onboarding
+# What
 
 ## Rules
 
